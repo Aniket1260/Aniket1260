@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Aniket! 🛠️ 👋
 
-<!--
-**Aniket1260/Aniket1260** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&pause=1000&color=58A6FF&width=500&lines=DevOps+%26+Cloud+Enthusiast;CI%2FCD+Pipeline+Architect;Java+%26+Python+Developer;Automation+%26+Workflow+Engineer" alt="Typing SVG" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+
+I am a software developer with a strong focus on **DevOps, Automation, and Cloud Infrastructure**. I enjoy designing robust CI/CD pipelines, automating system workflows using orchestration tools, and writing clean, scalable code in Java and Python.
+
+- ⚙️ **Orchestration & Workflows**: Experienced in authoring, scheduling, and monitoring workflows with **Apache Airflow**.
+- 🛠️ **Infrastructure as Code**: Automating server provisioning and monitoring setups with **Ansible**.
+- ☁️ **CI/CD & Cloud**: Building pipelines using **AWS CodePipeline**, **CodeDeploy**, **S3**, and **Jenkins** on Linux systems.
+
+### 📊 GitHub Activity & Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aniket1260&show_icons=true&theme=radial&hide_border=true&bg_color=0d1117&ring_color=58a6ff&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniket1260&layout=compact&theme=radial&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
+</p>
+
+
+### 🤝 Connect with Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/aniket1260" target="_blank">
+    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="anket1260@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
