@@ -18,9 +18,9 @@ I am a software developer with a strong focus on **DevOps, Automation, and Cloud
 ### 📊 GitHub Activity & Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aniket1260&show_icons=true&theme=radial&hide_border=true&bg_color=0d1117&ring_color=58a6ff&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Aniket1260&show_icons=true&theme=radial&hide_border=true&bg_color=0d1117&ring_color=58a6ff&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" width="48%" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aniket1260&layout=compact&theme=radial&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Aniket1260&layout=compact&theme=radial&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="48%" />
 </p>
 
 
@@ -31,7 +31,7 @@ I am a software developer with a strong focus on **DevOps, Automation, and Cloud
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="anket1260@gmail.com">
+  <a href="mailto:anket1260@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
