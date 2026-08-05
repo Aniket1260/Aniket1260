@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&pause=1000&color=58A6FF&width=500&lines=DevOps+%26+Cloud+Enthusiast;CI%2FCD+Pipeline+Architect;Java+%26+Python+Developer;Automation+%26+Workflow+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&pause=1000&color=58A6FF&width=500&lines=DevOps+%26+Cloud+Enthusiast;CI%2FCD+Pipeline+Architect;Automation+%26+Workflow+Engineer" alt="Typing SVG" />
 </p>
 
 ---
