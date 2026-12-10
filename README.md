@@ -36,7 +36,4 @@ I am a software developer with a strong focus on **DevOps, Automation, and Cloud
   <a href="tel:+919813913185">
     <img src="https://img.shields.io/badge/Call_Me-%2B91_9813913185-2EA44F?style=for-the-badge&logo=phone&logoColor=white" />
   </a>
-  <a href="https://wa.me/919813913185" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
 </p>
