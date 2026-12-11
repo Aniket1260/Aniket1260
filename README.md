@@ -33,7 +33,4 @@ I am a software developer with a strong focus on **DevOps, Automation, and Cloud
   <a href="mailto:aniket1260@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="tel:+919813913185">
-    <img src="https://img.shields.io/badge/Call_Me-%2B91_9813913185-2EA44F?style=for-the-badge&logo=phone&logoColor=white" />
-  </a>
 </p>
